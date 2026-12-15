@@ -1,0 +1,29 @@
+query DiscoverRepositories($query: String!, $cursor: String, $first: Int!) {
+  search(query: $query, type: REPOSITORY, first: $first, after: $cursor) {
+    repositoryCount
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      ... on Repository {
+        id
+        name
+        nameWithOwner
+        description
+        url
+        homepageUrl
+        stargazerCount
+        forkCount
+        createdAt
+        updatedAt
+        pushedAt
+        isArchived
+        isFork
+        isPrivate
+        primaryLanguage { name }
+        licenseInfo { spdxId }
+        repositoryTopics(first: 15) { nodes { topic { name } } }
+        defaultBranchRef { name target { oid } }
+      }
+    }
+  }
+  rateLimit { cost remaining resetAt }
+}

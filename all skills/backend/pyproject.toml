@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools==75.8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-directory-backend"
+version = "0.1.0"
+description = "Source-backed public repository directory API"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "alembic==1.17.2",
+  "fastapi==0.165.0",
+  "httpx==0.28.1",
+  "pydantic-settings==2.16.4",
+  "psycopg[binary]==3.3.10",
+  "sqlalchemy==2.1.10",
+  "uvicorn==0.38.0",
+]
+[project.optional-dependencies]
+dev = ["pytest==9.0.2", "ruff==0.14.9"]
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+ignore = ["UP017"]

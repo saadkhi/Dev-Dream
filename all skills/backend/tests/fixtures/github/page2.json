@@ -1,0 +1,31 @@
+{
+  "data": {
+    "search": {
+      "repositoryCount": 2,
+      "pageInfo": {"hasNextPage": false, "endCursor": "synthetic-cursor-2"},
+      "nodes": [
+        {
+          "id": "SYNTHETIC_PUBLIC_NODE_1",
+          "name": "agent-demo",
+          "nameWithOwner": "renamed-owner/agent-demo",
+          "description": null,
+          "url": "https://github.com/renamed-owner/agent-demo",
+          "homepageUrl": "https://example.test",
+          "stargazerCount": 7,
+          "forkCount": 1,
+          "createdAt": "2026-01-01T00:00:00Z",
+          "updatedAt": "2026-01-03T00:00:00Z",
+          "pushedAt": "2026-01-03T00:00:00Z",
+          "isArchived": false,
+          "isFork": false,
+          "isPrivate": false,
+          "primaryLanguage": {"name": "Python"},
+          "licenseInfo": {"spdxId": "MIT"},
+          "repositoryTopics": {"nodes": []},
+          "defaultBranchRef": {"name": "main", "target": {"oid": "SYNTHETIC_SHA"}}
+        }
+      ]
+    },
+    "rateLimit": {"cost": 1, "remaining": 4998, "resetAt": "2026-12-09T12:00:00Z"}
+  }
+}

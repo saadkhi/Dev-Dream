@@ -1,0 +1,11 @@
+[
+  {"key":"claude-code","query":"topic:claude-code archived:false is:public","category":"coding-agents","enabled":true,"priority":10},
+  {"key":"codex","query":"topic:codex archived:false is:public","category":"coding-agents","enabled":true,"priority":20},
+  {"key":"agent-skills","query":"topic:agent-skills archived:false is:public","category":"agent-skills","enabled":true,"priority":30},
+  {"key":"mcp-server","query":"topic:mcp-server archived:false is:public","category":"mcp-servers","enabled":true,"priority":40},
+  {"key":"model-context-protocol","query":"topic:model-context-protocol archived:false is:public","category":"mcp-servers","enabled":true,"priority":50},
+  {"key":"coding-agent","query":"topic:coding-agent archived:false is:public","category":"coding-agents","enabled":true,"priority":60},
+  {"key":"ai-agents","query":"topic:ai-agents archived:false is:public","category":"agent-frameworks","enabled":true,"priority":70},
+  {"key":"browser-automation","query":"topic:browser-automation archived:false is:public","category":"browser-automation","enabled":true,"priority":80},
+  {"key":"agent-skills-search","query":"agent-skills in:name,description archived:false is:public","category":"agent-skills","enabled":true,"priority":90}
+]

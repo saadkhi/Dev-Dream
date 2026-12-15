@@ -1,0 +1,11 @@
+[
+  {"slug":"agent-skills","name":"Agent skills","description":"Repository collections or tools focused on reusable agent skills."},
+  {"slug":"mcp-servers","name":"MCP servers","description":"Repositories implementing Model Context Protocol servers."},
+  {"slug":"coding-agents","name":"Coding agents","description":"Coding assistants and autonomous software development agents."},
+  {"slug":"browser-automation","name":"Browser automation","description":"Agent-oriented browser control and web automation."},
+  {"slug":"web-scraping-search","name":"Web scraping and search","description":"Web crawling, extraction, and search tools for agents."},
+  {"slug":"developer-tools","name":"Developer tools","description":"Developer utilities and SDKs for AI agent systems."},
+  {"slug":"agent-frameworks","name":"Agent frameworks","description":"Frameworks for building or orchestrating agents."},
+  {"slug":"curated-collections","name":"Curated collections","description":"Curated lists and directories of agent resources."},
+  {"slug":"uncategorized","name":"Uncategorized","description":"Public AI agent related repositories without a matching rule."}
+]

@@ -1,0 +1,39 @@
+{
+  "data": {
+    "search": {
+      "repositoryCount": 2,
+      "pageInfo": {"hasNextPage": true, "endCursor": "synthetic-cursor-1"},
+      "nodes": [
+        {
+          "id": "SYNTHETIC_PUBLIC_NODE_1",
+          "name": "agent-demo",
+          "nameWithOwner": "example-owner/agent-demo",
+          "description": "Test-only public agent repository",
+          "url": "https://github.com/example-owner/agent-demo",
+          "homepageUrl": null,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "createdAt": "2026-01-01T00:00:00Z",
+          "updatedAt": "2026-01-02T00:00:00Z",
+          "pushedAt": null,
+          "isArchived": false,
+          "isFork": false,
+          "isPrivate": false,
+          "primaryLanguage": null,
+          "licenseInfo": null,
+          "repositoryTopics": {"nodes": [{"topic": {"name": "ai-agents"}}]},
+          "defaultBranchRef": null
+        },
+        {
+          "id": "SYNTHETIC_PRIVATE_NODE",
+          "name": "private-example",
+          "nameWithOwner": "example-owner/private-example",
+          "url": "https://github.com/example-owner/private-example",
+          "isPrivate": true
+        },
+        null
+      ]
+    },
+    "rateLimit": {"cost": 1, "remaining": 4999, "resetAt": "2026-12-09T12:00:00Z"}
+  }
+}

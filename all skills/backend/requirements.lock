@@ -1,0 +1,11 @@
+# Direct backend and tool dependencies pinned for Python 3.12.
+# Transitive resolution must be completed in a Python 3.12 environment before release.
+alembic==1.17.2
+fastapi==0.165.0
+httpx==0.28.1
+pydantic-settings==2.16.4
+psycopg[binary]==3.3.10
+sqlalchemy==2.1.10
+uvicorn==0.38.0
+pytest==9.0.2
+ruff==0.14.9
